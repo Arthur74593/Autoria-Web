@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #14191D;
+    font-family: 'Inter', sans-serif;
+    color: #F4F4F4;
+}
+header{
+    background-color: #2B343A;
+    border-radius: 20px;
+    display: flex;
+    margin: 40px 100px;
+    padding: 12px 30px;
+    justify-content: space-between;
+    align-items: center;
+}
+#logo{
+    font-family:"poppins", sans-serif;
+    font-size: 32px;
+    color: #E8FA79;
+    text-decoration: none;
+    font-weight: 600;
+}
+#contato{
+    background-color: #E8FA79;
+    color: black;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 18px 60px;
+    border-radius: 50px;
+}
+nav > ul{
+    display: flex; 
+    gap: 76px;
+    list-style: none;
+}
+nav a{
+    position: relative;
+    color: #F4F4F4;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 400;
+}
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background-color: #E8FA79;
+    transition: 0.3s ease;
+}
+nav a:hover::after {
+    width: 100%;
+}
+#contato, #botao_explorar {
+    display: inline-block;
+    transition: 0.2s ease;
+}
+
+#contato:hover, #botao_explorar:hover {
+    transform: scale(1.05);
+}
+
+/* Separar essa coisa que ja ta me dando dor de cabeca  plmds */
+/* Parte principal do coiso */
+
+main{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 40px 100px;
+    gap: 60px;
+
+
+}
+.lado_de_ca{
+    max-width: 600px;
+}
+.lado_da_foto img{
+    width: 580px;
+    max-width: 100%;
+    height: auto;
+}
+.titulo{
+    margin-bottom: 25px;
+}
+.titulo h1{ /*meio redundante mas fzr oq né*/
+    font-size: 64px;
+    font-weight: 500;
+    line-height: 110%;
+}
+.legenda{
+    margin-bottom: 30px;
+}
+.legenda p{
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #A0A9B1;
+    max-width: 500px;
+}
+#botao_explorar{ /*sabor botao*/
+    text-decoration: none;
+    background-color: #E8FA79;
+    color: black;
+    padding: 18px 60px;
+    border-radius: 26px;
+}
