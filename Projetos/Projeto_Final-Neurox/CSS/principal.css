@@ -9,7 +9,7 @@ body{
     background-color: #14191D;
     font-family: 'Inter', sans-serif;
     color: #F4F4F4;
-    
+
 }
 header{
     background-color: #2B343A;
@@ -413,4 +413,96 @@ footer{
     font-size: 14px;
     font-weight: 400;
     color: #A0A9B1;
+}
+
+/* Rsposividade */
+
+@media screen and (max-width: 768px) {
+
+    header, main, footer {
+        margin: 20px;
+        width: auto;
+    }
+    header {
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+    }
+
+    #logo {
+        font-size: 28px;
+    }
+
+    nav > ul {
+        gap: 20px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    #contato {
+        font-size: 14px;
+        padding: 12px 30px;
+    }
+
+    .horizontal {
+        flex-direction: column;
+        gap: 24px;
+    }
+    .botao {
+    width: 100%;
+    text-align: center;
+    padding: 16px 20px;
+    font-size: 14px;
+    }
+
+    .lado_de_ca {
+        max-width: 100%;
+    }
+
+    .titulo h1 {
+        font-size: 36px;
+    }
+
+    .titulo h2, .titulo h3 {
+        font-size: 28px;
+    }
+
+    .legenda p, .textao {
+        font-size: 16px;
+    }
+
+    .cards {
+    flex-direction: column;
+    gap: 20px;
+    }
+
+    .card {
+        padding: 20px;
+    }   
+
+    footer {
+    flex-direction: column;
+    gap: 24px;
+    padding: 25px 20px;
+    text-align: center;
+    }
+
+    #footer_logo h2 {
+        font-size: 28px;
+    }
+
+    #footer_logo p {
+        font-size: 12px;
+    }
+
+    #creditos_footer p {
+        font-size: 12px;
+    }
+
+    footer .botao {
+        font-size: 12px;
+        padding: 12px 24px;
+    }
 }
