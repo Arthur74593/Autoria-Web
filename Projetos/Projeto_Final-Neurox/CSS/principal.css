@@ -40,7 +40,7 @@ html{
 section {
     scroll-margin-top: 120px;
 }
-/* sabor botoes */
+/* botoes */
 
 .botao {
     display: inline-block;
@@ -113,8 +113,7 @@ nav a.ativo::after{
     width: 100%;
 }
 
-/* Separar essa coisa que ja ta me dando dor de cabeca  plmds */
-/* Parte principal do coiso */
+/* Parte principal do site */
 
 main{
     margin: 40px 100px;
@@ -141,7 +140,7 @@ main{
 .titulo{
     margin-bottom: 25px;
 }
-.titulo h1{ /*meio redundante mas fzr oq né*/
+.titulo h1{ /*meio redundante */
     font-size: 64px;
     font-weight: 500;
     line-height: 110%;
@@ -156,6 +155,7 @@ main{
     color: #A0A9B1;
     max-width: 500px;
 }
+
 /*Especifico pag "ocerebro"*/
 
 .textao{
