@@ -480,7 +480,19 @@ footer{
 
     .card {
         padding: 20px;
-    }   
+    } 
+    .areas_tab table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    }
+
+    .areas_tab th,
+    .areas_tab td {
+        padding: 12px;
+        font-size: 14px;
+        min-width: 120px;
+    }
 
     footer {
     flex-direction: column;
