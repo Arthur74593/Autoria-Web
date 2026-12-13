@@ -1,42 +1,138 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Página Inicial - Neurox</title>
     <link rel="stylesheet" href="CSS/principal.css">
+    <link rel="icon" type="image/png" href="Imagens/Favicons_teste/favicon_amarelo_n.png">
 </head>
+
 <body>
-    <header>
-        <a href="index.html" id="logo">Neurox</a>   
+    <header id="topo">
+        <a href="index.html" id="logo">Neurox</a>
         <nav>
             <ul>
-                <li><a href="index.html">INÍCIO</a></li>
+                <li><a href="index.html" class="ativo">INÍCIO</a></li>
                 <li><a href="cerebro.html">O CÉREBRO</a></li>
                 <li><a href="tecnologia.html">TECNOLOGIA</a></li>
             </ul>
         </nav>
-        <a href="contato.html" id="contato">CONTATO</a>
+        <a href="contato.html" id="contato" class="botao">CONTATO</a>
     </header>
     <main>
-        <section class="lado_de_ca">
-            <div class="titulo">
-                <h1>A ciência por trás de quem somos.</h1>
-            </div>
-            <div class="legenda">
-                <p>Explore o universo da neurociência e descubra como o cérebro molda nossos pensamentos, 
-                    emoções, memórias e comportamentos.</p>
-            </div>
+        <section class="horizontal">
 
-            <a href="cerebro.html" id="botao_explorar">EXPLORE O CÉREBRO ↗</a>
+            <div class="lado_de_ca">
+                <div class="titulo">
+                    <h1>A ciência por trás de quem somos.</h1>
+                </div>
+                <div class="legenda">
+                    <p>Explore o universo da neurociência e descubra como o cérebro molda nossos pensamentos,
+                        emoções, memórias e comportamentos.</p>
+                    </div>
+                    
+                    <a href="#conhecendo" id="botao_explorar" class="botao">ENTENDA O CÉREBRO ↓</a>
+            </div>
+            
+            <div class="lado_da_foto">
+                <figure>
+                    <img src="Imagens/Pagina-Inicio/cerebro.png" alt="Imagem de cerebro">
+                </figure>
+            </div>
+            
+        </section>
 
+        <hr>
+
+        <section id="conhecendo" class="horizontal">
+
+            <div class="lado_de_ca">
+                <div class="pretitulo">
+                    <p>01 — CONHECENDO A NEUROCIÊNCIA</p>
+                </div>
+
+                <div class="titulo">
+                    <h3>Entender o cérebro é entender a nós mesmos.</h3>
+                </div>
+                <div class="textao">
+                    <p>A neurociência é o campo científico que estuda o sistema nervoso, investigando como suas estruturas e conexões possibilitam nossas emoções, pensamentos e comportamentos.</p>
+                    <p>Unindo biologia, psicologia, medicina e tecnologia, essa ciência busca compreender um dos sistemas mais complexos do corpo humano.</p>
+                </div>
+                <a href="#explore" class="botao_tabela botao">EXPLORAR O NEUROX ↓</a>
+                
+
+            </div>
+            <div class="lado_da_foto">
+                <figure>
+                    <img src="Imagens/Pagina-Inicio/neuronios.png" alt="Neuronios">
+                </figure>
+            </div> 
         </section>
-        <section class="lado_da_foto">
-            <figure>
-                <img src="Imagens/cerebro.png" alt="Imagem de cerebro">
-            </figure>
+        
+        <hr>
+
+        <section id="explore">
+
+            <div>
+                <div class="pretitulo">
+                    <p>02 — EXPLORE O NEUROX</p>
+                </div>
+
+                <div class="titulo">
+                    <h3>O conhecimento começa com a curiosidade.</h3>
+                </div>
+                <div class="legenda">
+                    <p>Descubra o que você pode explorar em nossa plataforma.</p>
+                </div>
+                
+            </div>
+            <div class="cards">
+
+                <article class="card">
+                    <figure>
+                        <img src="Imagens/Pagina-Inicio/brain.png" alt="">
+                    </figure>
+                    <h3>O cérebro</h3>
+                    <p>Conheça as estruturas cerebrais e suas principais funções.</p>
+                    <a href="cerebro.html">EXPLORAR ↗</a>
+                </article>
+                <article class="card">
+                    <figure>
+                        <img src="Imagens/Pagina-Inicio/cpu.png" alt="">
+                    </figure>
+                    <h3>Tecnologia</h3>
+                    <p>Descubra como a tecnologia está transformando a neurociência.</p>
+                    <a href="tecnologia.html">DESCOBRIR ↗</a>
+                </article>
+                <article class="card">
+                    <figure>
+                        <img src="Imagens/Pagina-Inicio/mail.png" alt="">
+                    </figure>
+                    <h3>Contato</h3>
+                    <p>Envie suas dúvidas, sugestões e opiniões sobre o projeto.</p>
+                    <a href="contato.html">ENTRAR EM CONTATO ↗</a>
+                </article>
+            </div>
         </section>
+
     </main>
-    
+    <footer>
+        <div id="footer_logo">
+            <h2>Neurox</h2>
+            <p>A ciência da mente humana.</p>
+        </div>
+        <div id="creditos_footer">
+            <p id="marcadagua">© 2026 Neurox</p>
+            <p>Desenvolvido por Arthur Galvão</p>
+        </div>
+
+        <a href="#topo" class="botao botao_tabela">VOLTAR AO TOPO ↑</a>
+
+
+    </footer>
+
 </body>
+
 </html>
